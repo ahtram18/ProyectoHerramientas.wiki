@@ -42,7 +42,19 @@ Para ver la aplicación Rails funcionando, es necesario iniciar el servidor, est
 Para verificar que el servidor este funcionando unicamente tecleamos http://localhost:3000 en el navegador web.  
 
 **SITIO DE CONTROL**  
-Para la segunda parte del proyecto, se alojo el código del blog en un sitio de control de versiones, en este caso, GitHub. Se utilizaron las bondades de GitHub para llevar a cabo la utilización de los sitios de control de versiones y el desarrollo de wiki, ya que GitHub es un hosting
+Para la segunda parte del proyecto, se alojo el código del blog en un sitio de control de versiones, en este caso, GitHub. Se utilizaron las bondades de GitHub para llevar a cabo la utilización de los sitios de control de versiones y el desarrollo de wiki, ya que GitHub es un hosting web. Para esto lo primero que tenemos que hacer es ingresar a http://github.com, autentificandonos con nuestro usuario.  
+Nos vamos a la sección de Create new reposity, le damos un nombre a nuestro repositorio, agregamos una descripción, indicamos si deseamos que sea público o privado, ya por último presionamos el botón de Create Repository.  
+Una vez hecho esto vamos a subir los archivos del blog creado en la máquina virtual de DigitalOcean, para esto, primero debemos descargar los archivos de la página del servidor Ubuntu.  
+Este paso lo realizaremos mediante el gestor de FTP FIlezilla, abrimos una terminal de Filezilla, colocamos la ip del servidor, el nombre del usuario y la contraseña, así como el puerto por medio del cual se hará la conexión, en este caso se utilizó el puerto 22, despues de realizar estos pasos se establece la conexión entre la máquina virtual de DigitalOcean y nuestra pc.  
+Bajamos los archivos que se generaron del blog y los guardamos en nuestro equipo de cómputo, ya que debemos subirlos al repositorio de Github.  
+
+Una vez abierto Github vamos a poner el repositorio en la máquina virtual, para esto, vamos a dar click en el +, seleccionamos el repositorio, presionamos el botón de Clone y damos click en el icono Clone, se abrirá una ventana en donde debemos seleccionar el lugar donde deseamos que se guarde el repositorio.  
+Vamos a copiar en la carpeta que se creo los archivos de la página que desarrollamos en DigitalOcean, automáticamente Github reconoce los archivos agregados, pero debemos aplicar los cambios, esto lo hacemos colocando un título en Summary y presionando el botón Commit to master, ya para terminar sincronizamos el repossitorio que esta remoto (Github), presionando el botón Sync.  
+
+Github nos ofrece la opción de desarrollar un wiki, para esto, seleccionamos el repositorio en el cual queremos alojar nuestra wiki, una vez que hemos accedido al repositorio deseado,debemos seleccionar la opción donde wiki.  
+El siguiente paso es crear la primera página, presionando el botón New Page y poniendole un nombre, despues ya podemos empezar a editar la wiki
+
+
 
 
 
